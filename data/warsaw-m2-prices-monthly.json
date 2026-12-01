@@ -1334,109 +1334,127 @@
   {
     "year": 2025,
     "month": 1,
-    "priceM2_pln": 14365.88,
+    "priceM2_pln": 14366.02,
     "priceM2_gold": 40.29
   },
   {
     "year": 2025,
     "month": 2,
-    "priceM2_pln": 14365.88,
+    "priceM2_pln": 14366.02,
     "priceM2_gold": 38.5
   },
   {
     "year": 2025,
     "month": 3,
-    "priceM2_pln": 14365.88,
+    "priceM2_pln": 14366.02,
     "priceM2_gold": 38.82
   },
   {
     "year": 2025,
     "month": 4,
-    "priceM2_pln": 14524.13,
+    "priceM2_pln": 14524.34,
     "priceM2_gold": 37.06
   },
   {
     "year": 2025,
     "month": 5,
-    "priceM2_pln": 14524.13,
+    "priceM2_pln": 14524.34,
     "priceM2_gold": 36.53
   },
   {
     "year": 2025,
     "month": 6,
-    "priceM2_pln": 14524.13,
+    "priceM2_pln": 14524.34,
     "priceM2_gold": 36.36
   },
   {
     "year": 2025,
     "month": 7,
-    "priceM2_pln": 14303.44,
+    "priceM2_pln": 14303.54,
     "priceM2_gold": 36.66
   },
   {
     "year": 2025,
     "month": 8,
-    "priceM2_pln": 14303.44,
+    "priceM2_pln": 14303.54,
     "priceM2_gold": 36.11
   },
   {
     "year": 2025,
     "month": 9,
-    "priceM2_pln": 14303.44,
+    "priceM2_pln": 14303.54,
     "priceM2_gold": 33.6
   },
   {
     "year": 2025,
     "month": 10,
-    "priceM2_pln": 14424.92,
+    "priceM2_pln": 14425.12,
     "priceM2_gold": 30.4
   },
   {
     "year": 2025,
     "month": 11,
-    "priceM2_pln": 14424.92,
+    "priceM2_pln": 14425.12,
     "priceM2_gold": 30.0
   },
   {
     "year": 2025,
     "month": 12,
-    "priceM2_pln": 14424.92,
+    "priceM2_pln": 14425.12,
     "priceM2_gold": 28.98
   },
   {
     "year": 2026,
     "month": 1,
-    "priceM2_pln": 14586.99,
+    "priceM2_pln": 14586.45,
     "priceM2_gold": 26.74
   },
   {
     "year": 2026,
     "month": 2,
-    "priceM2_pln": 14586.99,
-    "priceM2_gold": 25.43
+    "priceM2_pln": 14586.45,
+    "priceM2_gold": 25.42
   },
   {
     "year": 2026,
     "month": 3,
-    "priceM2_pln": 14586.99,
+    "priceM2_pln": 14586.45,
     "priceM2_gold": 25.06
   },
   {
     "year": 2026,
     "month": 4,
-    "priceM2_pln": 14730.8,
-    "priceM2_gold": 26.67
+    "priceM2_pln": 14746.94,
+    "priceM2_gold": 26.7
   },
   {
     "year": 2026,
     "month": 5,
-    "priceM2_pln": 14730.8,
-    "priceM2_gold": 27.48
+    "priceM2_pln": 14746.94,
+    "priceM2_gold": 27.51
   },
   {
     "year": 2026,
     "month": 6,
-    "priceM2_pln": 14730.8,
-    "priceM2_gold": 29.16
+    "priceM2_pln": 14746.94,
+    "priceM2_gold": 29.19
+  },
+  {
+    "year": 2026,
+    "month": 7,
+    "priceM2_pln": 14872.93,
+    "priceM2_gold": 30.09
+  },
+  {
+    "year": 2026,
+    "month": 8,
+    "priceM2_pln": 14872.93,
+    "priceM2_gold": 28.37
+  },
+  {
+    "year": 2026,
+    "month": 9,
+    "priceM2_pln": 14872.93,
+    "priceM2_gold": 28.31
   }
 ]

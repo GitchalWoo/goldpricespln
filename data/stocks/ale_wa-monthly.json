@@ -1,8 +1,8 @@
 {
   "ticker": "ALE.WA",
   "name": "Allegro",
-  "generated": "2026-11-01T02:11:58.092790",
-  "data_points": 73,
+  "generated": "2026-12-01T02:15:34.618531",
+  "data_points": 74,
   "currency": "local",
   "note": "price_gold values are in grams of gold (1000 proof from NBP)",
   "data": [
@@ -735,6 +735,16 @@
       "close": 59.55,
       "volume": 3749262,
       "price_gold": 0.11
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "open": NaN,
+      "high": 69.33,
+      "low": 57.03,
+      "close": NaN,
+      "volume": 11572075,
+      "price_gold": NaN
     }
   ]
 }

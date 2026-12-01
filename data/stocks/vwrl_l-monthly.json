@@ -1,8 +1,8 @@
 {
   "ticker": "VWRL.L",
   "name": "Vanguard FTSE All-World UCITS ETF",
-  "generated": "2026-11-01T02:11:59.564644",
-  "data_points": 166,
+  "generated": "2026-12-01T02:15:36.752727",
+  "data_points": 167,
   "currency": "PLN",
   "note": "price_gold values are in grams of gold (1000 proof from NBP)",
   "data": [
@@ -1665,6 +1665,16 @@
       "close": 135.96,
       "volume": 173047,
       "price_gold": 0.26
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "open": NaN,
+      "high": 138.79,
+      "low": 128.34,
+      "close": NaN,
+      "volume": 90461,
+      "price_gold": NaN
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "PKN.WA",
   "name": "Orlen",
-  "generated": "2026-11-01T02:11:58.630697",
-  "data_points": 166,
+  "generated": "2026-12-01T02:15:35.421885",
+  "data_points": 167,
   "currency": "local",
   "note": "price_gold values are in grams of gold (1000 proof from NBP)",
   "data": [
@@ -1665,6 +1665,16 @@
       "close": 146.38,
       "volume": 1416536,
       "price_gold": 0.28
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "open": NaN,
+      "high": 149.0,
+      "low": 114.36,
+      "close": NaN,
+      "volume": 2415659,
+      "price_gold": NaN
     }
   ]
 }

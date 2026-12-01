@@ -1,8 +1,8 @@
 {
   "ticker": "SPY",
   "name": "SPDR S&P 500 ETF",
-  "generated": "2026-11-01T02:11:59.842355",
-  "data_points": 166,
+  "generated": "2026-12-01T02:15:37.253659",
+  "data_points": 167,
   "currency": "local",
   "note": "price_gold values are in grams of gold (1000 proof from NBP)",
   "data": [
@@ -1663,8 +1663,18 @@
       "high": 781.62,
       "low": 750.36,
       "close": 755.72,
-      "volume": 77625800,
+      "volume": 77696500,
       "price_gold": 1.46
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "open": 731.83,
+      "high": 775.64,
+      "low": 686.75,
+      "close": 732.92,
+      "volume": 59838400,
+      "price_gold": 1.49
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "VOO",
   "name": "Vanguard S&P 500 ETF",
-  "generated": "2026-11-01T02:12:00.124363",
-  "data_points": 166,
+  "generated": "2026-12-01T02:15:37.654030",
+  "data_points": 167,
   "currency": "local",
   "note": "price_gold values are in grams of gold (1000 proof from NBP)",
   "data": [
@@ -149,7 +149,7 @@
     {
       "year": 2014,
       "month": 3,
-      "open": 138.87,
+      "open": 138.86,
       "high": 139.97,
       "low": 136.08,
       "close": 139.12,
@@ -729,7 +729,7 @@
     {
       "year": 2019,
       "month": 1,
-      "open": 218.29,
+      "open": 218.3,
       "high": 220.67,
       "low": 198.86,
       "close": 220.2,
@@ -870,9 +870,9 @@
       "year": 2020,
       "month": 3,
       "open": 218.0,
-      "high": 261.26,
+      "high": 261.27,
       "low": 182.58,
-      "close": 215.6,
+      "close": 215.61,
       "volume": 10386300,
       "price_gold": 1.05
     },
@@ -1663,8 +1663,18 @@
       "high": 718.47,
       "low": 689.75,
       "close": 694.81,
-      "volume": 9959200,
+      "volume": 9983800,
       "price_gold": 1.34
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "open": 672.8,
+      "high": 707.09,
+      "low": 631.24,
+      "close": 672.84,
+      "volume": 9534400,
+      "price_gold": 1.36
     }
   ]
 }

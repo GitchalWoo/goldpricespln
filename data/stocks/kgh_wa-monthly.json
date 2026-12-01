@@ -1,8 +1,8 @@
 {
   "ticker": "KGH.WA",
   "name": "KGHM",
-  "generated": "2026-11-01T02:11:58.377663",
-  "data_points": 166,
+  "generated": "2026-12-01T02:15:35.027028",
+  "data_points": 167,
   "currency": "local",
   "note": "price_gold values are in grams of gold (1000 proof from NBP)",
   "data": [
@@ -150,7 +150,7 @@
       "year": 2014,
       "month": 3,
       "open": 90.7,
-      "high": 102.89,
+      "high": 102.9,
       "low": 83.04,
       "close": 91.62,
       "volume": 614535,
@@ -1665,6 +1665,16 @@
       "close": 281.6,
       "volume": 1575299,
       "price_gold": 0.54
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "open": NaN,
+      "high": 294.1,
+      "low": 222.75,
+      "close": NaN,
+      "volume": 1474800,
+      "price_gold": NaN
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "IUSA.L",
   "name": "iShares Core S&P 500 UCITS ETF",
-  "generated": "2026-11-01T02:11:59.279760",
-  "data_points": 166,
+  "generated": "2026-12-01T02:15:36.324484",
+  "data_points": 167,
   "currency": "PLN",
   "note": "price_gold values are in grams of gold (1000 proof from NBP)",
   "data": [
@@ -49,7 +49,7 @@
     {
       "year": 2013,
       "month": 5,
-      "open": 1079.38,
+      "open": 1079.37,
       "high": 1116.32,
       "low": 1012.94,
       "close": 1084.74,
@@ -59,7 +59,7 @@
     {
       "year": 2013,
       "month": 6,
-      "open": 1056.41,
+      "open": 1056.42,
       "high": 1070.72,
       "low": 1008.11,
       "close": 1054.79,
@@ -129,7 +129,7 @@
     {
       "year": 2014,
       "month": 1,
-      "open": 1079.63,
+      "open": 1079.62,
       "high": 1126.79,
       "low": 1066.4,
       "close": 1081.37,
@@ -301,7 +301,7 @@
       "month": 6,
       "open": 1308.49,
       "high": 1382.63,
-      "low": 1301.26,
+      "low": 1301.25,
       "close": 1304.75,
       "volume": 874476,
       "price_gold": 9.24
@@ -490,7 +490,7 @@
       "year": 2017,
       "month": 1,
       "open": 1810.41,
-      "high": 1879.13,
+      "high": 1879.14,
       "low": 1793.18,
       "close": 1793.18,
       "volume": 355400,
@@ -522,7 +522,7 @@
       "open": 1841.92,
       "high": 1894.74,
       "low": 1811.52,
-      "close": 1832.93,
+      "close": 1832.94,
       "volume": 204907,
       "price_gold": 11.38
     },
@@ -600,7 +600,7 @@
       "year": 2017,
       "month": 12,
       "open": 1982.99,
-      "high": 2004.13,
+      "high": 2004.14,
       "low": 1933.22,
       "close": 1983.36,
       "volume": 93831,
@@ -609,7 +609,7 @@
     {
       "year": 2018,
       "month": 1,
-      "open": 1985.73,
+      "open": 1985.74,
       "high": 2034.43,
       "low": 1961.76,
       "close": 1982.99,
@@ -739,7 +739,7 @@
     {
       "year": 2019,
       "month": 2,
-      "open": 2089.19,
+      "open": 2089.2,
       "high": 2153.88,
       "low": 2054.23,
       "close": 2092.44,
@@ -752,7 +752,7 @@
       "open": 2157.97,
       "high": 2171.7,
       "low": 2080.7,
-      "close": 2159.96,
+      "close": 2159.97,
       "volume": 466798,
       "price_gold": 13.58
     },
@@ -1019,7 +1019,7 @@
     {
       "year": 2021,
       "month": 6,
-      "open": 3088.88,
+      "open": 3088.87,
       "high": 3096.37,
       "low": 2933.14,
       "close": 3094.0,
@@ -1030,7 +1030,7 @@
       "year": 2021,
       "month": 7,
       "open": 3126.35,
-      "high": 3189.57,
+      "high": 3189.56,
       "low": 3084.63,
       "close": 3149.46,
       "volume": 59702,
@@ -1100,7 +1100,7 @@
       "year": 2022,
       "month": 2,
       "open": 3218.22,
-      "high": 3377.64,
+      "high": 3377.63,
       "low": 3055.26,
       "close": 3257.83,
       "volume": 160896,
@@ -1272,7 +1272,7 @@
       "open": 3545.53,
       "high": 3569.27,
       "low": 3348.84,
-      "close": 3549.53,
+      "close": 3549.52,
       "volume": 57839,
       "price_gold": 14.1
     },
@@ -1580,7 +1580,7 @@
       "year": 2026,
       "month": 2,
       "open": 5098.65,
-      "high": 5124.4,
+      "high": 5124.39,
       "low": 4973.41,
       "close": 5093.9,
       "volume": 154775,
@@ -1663,8 +1663,18 @@
       "high": 5900.0,
       "low": 5641.75,
       "close": 5648.5,
-      "volume": 217658,
+      "volume": 217659,
       "price_gold": 10.9
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "open": NaN,
+      "high": 7307.25,
+      "low": 5322.0,
+      "close": NaN,
+      "volume": 263969,
+      "price_gold": NaN
     }
   ]
 }
