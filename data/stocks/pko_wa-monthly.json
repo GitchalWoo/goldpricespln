@@ -1,8 +1,8 @@
 {
   "ticker": "PKO.WA",
   "name": "PKO BP",
-  "generated": "2026-12-01T02:15:35.942276",
-  "data_points": 167,
+  "generated": "2027-01-01T02:10:44.086790",
+  "data_points": 168,
   "currency": "local",
   "note": "price_gold values are in grams of gold (1000 proof from NBP)",
   "data": [
@@ -1669,12 +1669,22 @@
     {
       "year": 2026,
       "month": 11,
-      "open": NaN,
+      "open": 112.1,
       "high": 121.34,
       "low": 108.14,
-      "close": NaN,
+      "close": 112.22,
       "volume": 5436737,
-      "price_gold": NaN
+      "price_gold": 0.23
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "open": 109.78,
+      "high": 116.26,
+      "low": 99.45,
+      "close": 108.3,
+      "volume": 1528201,
+      "price_gold": 0.22
     }
   ]
 }
